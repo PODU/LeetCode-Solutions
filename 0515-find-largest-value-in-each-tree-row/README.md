@@ -1,0 +1,15 @@
+﻿# 515. Find Largest Value in Each Tree Row
+
+**Difficulty:** Medium
+**Topics:** Tree, Depth-First Search, Breadth-First Search, Binary Tree
+**Link:** https://leetcode.com/problems/find-largest-value-in-each-tree-row/
+
+## Problem
+
+Max per level. BFS by layers. O(n).
+
+See LeetCode for full statement, examples, and constraints.
+
+## Solution
+
+See [solution.js](./solution.js). Verdict: **Accepted**.
