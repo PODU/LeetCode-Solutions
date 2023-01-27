@@ -1,0 +1,25 @@
+/**
+ * @param {number[][]} grid
+ * @return {number}
+ */
+var maxIncreaseKeepingSkyline = function(grid) {
+  const n = grid.length;
+  const rowMax = new Array(n).fill(0);
+  const colMax = new Array(n).fill(0);
+
+  for (let i = 0; i < n; i++) {
+    for (let j = 0; j < n; j++) {
+      const v = grid[i][j];
+      if (v > rowMax[i]) rowMax[i] = v;
+      if (v > colMax[j]) colMax[j] = v;
+    }
+  }
+
+  let total = 0;
+  for (let i = 0; i < n; i++) {
+    for (let j = 0; j < n; j++) {
+      total += Math.min(rowMax[i], colMax[j]) - grid[i][j];
+    }
+  }
+  return total;
+};
