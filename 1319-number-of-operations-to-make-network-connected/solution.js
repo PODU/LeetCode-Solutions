@@ -1,0 +1,28 @@
+/**
+ * @param {number} n
+ * @param {number[][]} connections
+ * @return {number}
+ */
+// need at least n-1 cables; otherwise the answer is
+var makeConnected = function(n, connections) {
+    if (connections.length < n - 1) return -1;
+
+    const parent = Array.from({ length: n }, (_, i) => i);
+    const find = (x) => {
+        while (parent[x] !== x) {
+            parent[x] = parent[parent[x]];
+            x = parent[x];
+        }
+        return x;
+    };
+
+    let components = n;
+    for (const [a, b] of connections) {
+        const ra = find(a), rb = find(b);
+        if (ra !== rb) {
+            parent[ra] = rb;
+            components--;
+        }
+    }
+    return components - 1;
+};
