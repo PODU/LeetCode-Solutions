@@ -1,0 +1,15 @@
+﻿# 1732. Find the Highest Altitude
+
+**Difficulty:** Easy
+**Topics:** Array, Prefix Sum
+**Link:** https://leetcode.com/problems/find-the-highest-altitude/
+
+## Problem
+
+Running prefix sum of gains; track max altitude. O(n).
+
+See LeetCode for the full statement, examples, and constraints.
+
+## Solution
+
+See [solution.js](./solution.js). Verdict: **Accepted**.
