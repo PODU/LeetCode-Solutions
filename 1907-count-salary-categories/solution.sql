@@ -1,0 +1,7 @@
+# Write your MySQL query statement below
+# All three categories must appear even with zero accounts.
+SELECT 'Low Salary' AS category, SUM(income < 20000) AS accounts_count FROM Accounts
+UNION
+SELECT 'Average Salary', SUM(income BETWEEN 20000 AND 50000) FROM Accounts
+UNION
+SELECT 'High Salary', SUM(income > 50000) FROM Accounts;
