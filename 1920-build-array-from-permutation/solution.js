@@ -1,0 +1,11 @@
+/**
+ * @param {number[]} nums
+ * @return {number[]}
+ */
+// directly apply ans[i] = nums[nums[i]]. Straightforward indexing
+var buildArray = function(nums) {
+    const n = nums.length;
+    const ans = new Array(n);
+    for (let i = 0; i < n; i++) ans[i] = nums[nums[i]];
+    return ans;
+};
