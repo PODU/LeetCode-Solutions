@@ -1,0 +1,13 @@
+﻿# 2318. Number of Distinct Roll Sequences
+
+**Difficulty:** Hard
+**Topics:** 
+**Link:** https://leetcode.com/problems/number-of-distinct-roll-sequences/
+
+## Problem
+
+See LeetCode for the full statement, examples, and constraints.
+
+## Solution
+
+See [solution.js](./solution.js). Verdict: **Accepted**.
