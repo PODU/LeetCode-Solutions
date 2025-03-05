@@ -1,0 +1,13 @@
+﻿# 2715. Timeout Cancellation
+
+**Difficulty:** Easy
+**Topics:** 
+**Link:** https://leetcode.com/problems/timeout-cancellation/
+
+## Problem
+
+See LeetCode for the full statement, examples, and constraints.
+
+## Solution
+
+See [solution.js](./solution.js). Verdict: **Accepted**.
